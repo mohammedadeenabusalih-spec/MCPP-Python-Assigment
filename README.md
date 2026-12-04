@@ -3,7 +3,7 @@ MCPP Python Assignment
 
 Student Details
 
-- Name: mohammed Adeen 
+- Name: Mohammed Adeen 
 - USN: MT26ME060
 - Section: F
 - Subject: Modern Computing and Python Programming
